@@ -1,12 +1,13 @@
- <div align="center">
+
+<div align="center">
 
 <img src="./asset/profile.png" width="160" height="160" alt="M. Ikhwan Profile"/>
 
 # Hi, I'm M. Ikhwan 👋
 
-### Informatics & Computer Engineering
+### Informatics & Computer Engineering Education Graduate
 
-**Web Developer | Mobile App Developer | Laravel Developer**
+**Mobile App Developer | Backend Developer | Web Developer**
 
 Building useful digital products through code, creativity, and continuous learning.
 
@@ -24,26 +25,92 @@ Building useful digital products through code, creativity, and continuous learni
 
 ## 👨‍💻 About Me
 
-Hello! I'm **M. Ikhwan**, a graduate of Informatics and Computer Engineering Education (PTIK).
+Hello! I'm **M. Ikhwan**, a graduate of **Informatics and Computer Engineering Education (PTIK)** from Universitas Islam Negeri Sjech M. Djamil Djambek Bukittinggi.
 
-I'm passionate about software development, especially web applications, mobile applications, database management, and information technology.
+I have a strong interest in technology, software engineering, mobile application development, web development, backend systems, database management, and computer networking.
 
-I enjoy transforming ideas into practical digital solutions, exploring modern technologies, and continuously improving my development skills.
+I enjoy transforming ideas into practical digital solutions, exploring new technologies, and continuously improving my development skills.
 
-- 🎓 Informatics & Computer Engineering Education
-- 💻 Interested in Web Application Development
-- 📱 Interested in Android & Mobile Development
-- 🚀 Currently developing **Daylivery**
-- 🗄️ Experienced with Laravel, PHP, and MySQL
+- 🎓 Bachelor's Degree in Informatics & Computer Engineering Education (2022–2026)
+- 📊 IPK: 3.48 / 4.00
+- 📱 Mobile Application Development using Flutter & Dart
+- 🌐 Backend and REST API Development using Laravel & PHP
+- 🗄️ Database Management using MySQL
+- 🔧 Version Control using Git & GitHub
+- 🚀 Currently developing **OTW (Online To Warung)**
+- 💡 Interested in building useful and user-friendly digital products
 - 🌱 Always learning and exploring new technologies
 
 ---
 
-## 🚀 Featured Projects
+## 🎓 Education
 
-### 🛵 Daylivery — Food Delivery Application
+### 🎓 Universitas Islam Negeri Sjech M. Djamil Djambek Bukittinggi
 
-**Daylivery** is a food delivery platform designed to connect customers, sellers, and drivers through an integrated mobile application.
+**Bachelor's Degree – Informatics and Computer Engineering Education (PTIK)**
+
+📅 2022 – 2026
+
+📊 IPK: **3.48 / 4.00**
+
+📍 Kubang Putiah, Banuhampu, Agam, West Sumatra, Indonesia
+
+---
+
+### 🏫 SMA Negeri 1 Padang Gelugur
+
+**Senior High School**
+
+📅 2019 – 2022
+
+📊 Final Grade: **89,41**
+
+📍 Sitombol Padang Gelugua, Padang Gelugur, Pasaman, West Sumatra, Indonesia
+
+---
+
+### 🏫 MTsN 2 Pasaman
+
+**Junior High School**
+
+📅 2016 – 2019
+
+📍 Taruang-Taruang, Rao, Pasaman, West Sumatra, Indonesia
+
+---
+
+### 🏫 MIN 2 Pasaman
+
+**Elementary School**
+
+📅 2010 – 2016
+
+📍 Sitombol Padang Gelugua, Padang Gelugur, Pasaman, West Sumatra, Indonesia
+
+---
+
+## 💼 Work Experience
+
+### 🚀 OTW (Online To Warung)
+
+**Mobile & Backend Application Developer**
+
+📍 Durian Tinggi, Lubuk Sikaping, Pasaman, West Sumatra
+
+📅 2026 – Present
+
+Developing **OTW**, an online food ordering and delivery platform that connects customers, sellers, and drivers through an integrated digital system.
+
+**Responsibilities:**
+- Designing and developing mobile applications using Flutter and Dart.
+- Building backend systems and REST APIs using PHP and Laravel.
+- Designing and managing MySQL database structures.
+- Developing registration, authentication, and user management features.
+- Implementing food ordering and store management systems.
+- Developing driver delivery management and location tracking.
+- Implementing push notifications and order management.
+- Performing testing, debugging, maintenance, and system improvements.
+- Managing the application development process from planning to implementation.
 
 **Technologies:**
 - Flutter & Dart
@@ -51,15 +118,27 @@ I enjoy transforming ideas into practical digital solutions, exploring modern te
 - MySQL
 - REST API
 - Firebase Cloud Messaging
-- OpenStreetMap / OSRM
+- OpenStreetMap & OSRM
 
-**Main Features:**
-- Customer, Seller, and Driver roles
-- Food ordering and order management
-- Driver location tracking
-- Delivery management
-- Push notifications
-- Admin dashboard
+---
+
+### 🌐 Kabar Travel
+
+**Website Management**
+
+📍 Kubang Putiah, Banuhampu, Agam, West Sumatra
+
+📅 2025
+
+Responsible for managing and maintaining the official Kabar Travel website in Bukittinggi.
+
+**Responsibilities:**
+- Managing and maintaining the official website.
+- Updating website content and information.
+- Maintaining website appearance and usability.
+- Troubleshooting and resolving technical issues.
+- Ensuring website information remains informative and accessible.
+- Supporting website operations and technical maintenance.
 
 ---
 
@@ -70,15 +149,13 @@ An Android-based interactive learning application designed to help students unde
 **Technologies:**
 - MIT App Inventor
 - Android
-- Speech Recognition
-- Text-to-Speech
 
 **Features:**
 - 📖 Interactive Tajwid Materials
-- 🔊 Audio Pronunciation
-- 🎤 Reading Practice
+- 🔊 Audio Learning
+- 🎤 Learning Practice
 - 🧠 Interactive Quizzes
-- 📊 Automatic Scoring
+- 📊 Learning Evaluation
 
 ---
 
@@ -90,7 +167,9 @@ A web-based application designed to support school health unit administration an
 - Laravel
 - PHP
 - MySQL
-- HTML, CSS, JavaScript
+- HTML
+- CSS
+- JavaScript
 
 **Features:**
 - Patient Visit Management
@@ -111,7 +190,7 @@ A web-based application designed to support school health unit administration an
 
 </div>
 
-### Frameworks & Libraries
+### Frameworks & Development
 
 <div align="center">
 
@@ -133,13 +212,13 @@ A web-based application designed to support school health unit administration an
 
 | Category | Technologies |
 |---|---|
-| Programming | PHP, Python, Java, C++, Dart |
-| Web Development | HTML, CSS, JavaScript |
-| Frameworks | Laravel, CodeIgniter, Flutter |
+| Programming | PHP, JavaScript, Dart |
+| Web Development | HTML, CSS, JavaScript, Bootstrap |
+| Backend Development | Laravel, PHP, REST API |
 | Mobile Development | Flutter, MIT App Inventor, Android |
 | Database | MySQL, SQL |
-| Networking | LAN, IP Addressing, Troubleshooting |
-| Tools | Git, GitHub, VS Code, XAMPP, Laragon |
+| Networking | Computer Networking, Network Troubleshooting |
+| Tools | Git, GitHub, Android Studio |
 | Platforms | Windows, Linux, Android |
 
 ---
@@ -166,11 +245,19 @@ I'm currently focusing on:
 
 - 🚀 Advanced Laravel Development
 - 📱 Flutter Mobile Application Development
-- 🔥 REST API Integration
-- 🗄️ Database Architecture
+- 🔥 REST API Development & Integration
+- 🗄️ Database Design & Architecture
 - 🔔 Firebase Cloud Messaging
 - 🌐 Application Deployment
 - 🔐 Application Security
+- 📍 Location-Based Application Development
+
+---
+
+## 🌐 Languages
+
+- 🇮🇩 Indonesian — Native
+- 🇬🇧 English — Language skills
 
 ---
 
@@ -178,9 +265,15 @@ I'm currently focusing on:
 
 <div align="center">
 
-<a href="https://github.com/Wan2210">
-<img src="https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-</a>
+[![GitHub](https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Wan2210)
+
+[![Email](https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:imikhwan8@gmail.com)
+
+[![Instagram](https://img.shields.io/badge/Instagram-Follow%20Me-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/Ikhwan_2210/)
+
+<br/>
+
+📍 Pasaman, West Sumatra, Indonesia
 
 </div>
 
