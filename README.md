@@ -184,9 +184,19 @@ A web-based application designed to support school health unit administration an
 
 ### Programming Languages
 
+### Programming Languages & Office Tools
+
 <div align="center">
 
 <img src="https://skillicons.dev/icons?i=php,python,java,cpp,html,css,js,dart" />
+
+<br/><br/>
+<p align="center">
+  <img src="https://img.shields.io/badge/Microsoft_Word-2B579A?style=for-the-badge&logo=microsoftword&logoColor=white" alt="Word"/>
+  <img src="https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Excel"/>
+  <img src="https://img.shields.io/badge/Microsoft_PowerPoint-B7472A?style=for-the-badge&logo=microsoftpowerpoint&logoColor=white" alt="PowerPoint"/>
+  <img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white" alt="Canva"/>
+</p>
 
 </div>
 
@@ -218,9 +228,10 @@ A web-based application designed to support school health unit administration an
 | Mobile Development | Flutter, MIT App Inventor, Android |
 | Database | MySQL, SQL |
 | Networking | Computer Networking, Network Troubleshooting |
-| Tools | Git, GitHub, Android Studio |
+| Microsoft Office | Microsoft Word, Microsoft Excel, Microsoft PowerPoint |
+| Graphic Design | Canva |
+| Tools | Git, GitHub, Android Studio, VS Code |
 | Platforms | Windows, Linux, Android |
-
 ---
 
 ## 📊 GitHub Statistics
