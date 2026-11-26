@@ -222,7 +222,7 @@ A web-based application designed to support school health unit administration an
 
 | Category | Technologies |
 |---|---|
-| Programming | PHP, JavaScript, Dart |
+| Programming | PHP, Java, Dart, Python |
 | Web Development | HTML, CSS, JavaScript, Bootstrap |
 | Backend Development | Laravel, PHP, REST API |
 | Mobile Development | Flutter, MIT App Inventor, Android |
